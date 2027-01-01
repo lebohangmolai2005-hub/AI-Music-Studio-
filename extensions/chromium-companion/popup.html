@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Music Hub</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="brand">AI Music Hub</div>
+      <div id="conn-status" class="status">Disconnected</div>
+    </header>
+
+    <nav class="tabs">
+      <button class="tab active" data-tab="send">Share</button>
+      <button class="tab" data-tab="playlists">Playlists</button>
+      <button class="tab" data-tab="downloads">Downloads</button>
+      <button class="tab" data-tab="settings">Settings</button>
+    </nav>
+
+    <main>
+      <section id="tab-send" class="panel active">
+        <p class="label">Current Tab</p>
+        <p id="page-title" class="page-title">Loading tab...</p>
+        <p id="page-url" class="page-url"></p>
+
+        <div class="actions">
+          <button id="btn-send-assistant" class="btn primary">Send to AI Assistant</button>
+          <button id="btn-send-download" class="btn secondary">Send Authorised Download</button>
+          <button id="btn-save-meta" class="btn secondary">Save Metadata Link</button>
+        </div>
+        <p id="feedback" class="feedback"></p>
+      </section>
+
+      <section id="tab-playlists" class="panel">
+        <div id="playlist-list" class="list">Loading playlists...</div>
+      </section>
+
+      <section id="tab-downloads" class="panel">
+        <div id="download-list" class="list">Loading downloads...</div>
+      </section>
+
+      <section id="tab-settings" class="panel">
+        <label class="label" for="input-url">AI Music Hub URL</label>
+        <input id="input-url" type="url" placeholder="https://your-app-url.run.app" />
+
+        <label class="label" for="input-token">Pairing Token</label>
+        <input id="input-token" type="password" placeholder="amh_..." />
+
+        <button id="btn-save-settings" class="btn primary">Save & Test Connection</button>
+        <p id="settings-feedback" class="feedback"></p>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

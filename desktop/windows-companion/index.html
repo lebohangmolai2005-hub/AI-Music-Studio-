@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Music Hub — Windows Companion</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>AI Music Hub · Windows Companion</h1>
+      <span id="status-badge">Disconnected</span>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>1. Authorised Music Directory</h2>
+        <p id="music-dir" class="mono">Not selected yet (e.g., D:\Music\AI Music Hub\)</p>
+        <div class="row">
+          <button id="btn-choose-dir" class="primary">Choose Music Folder</button>
+          <button id="btn-open-explorer">Open in File Explorer</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. Connect to AI Music Hub</h2>
+        <input id="server-url" type="url" placeholder="https://your-app-url.run.app" />
+        <input id="pairing-token" type="password" placeholder="Pairing token (amh_...)" />
+        <div class="row">
+          <button id="btn-connect" class="primary">Save & Connect</button>
+          <button id="btn-sync">Sync Pending Commands</button>
+        </div>
+        <p id="conn-msg" class="muted"></p>
+      </section>
+
+      <section class="card">
+        <h2>3. Local Folder & Playlist Tools</h2>
+        <div class="row">
+          <input id="folder-name" placeholder="e.g., My Amapiano Mix/Kabza De Small" />
+          <button id="btn-create-folder">Create Folder</button>
+        </div>
+        <div class="row">
+          <button id="btn-scan-files">Scan Audio Files</button>
+          <button id="btn-dupes">Find Duplicates</button>
+          <button id="btn-m3u">Export M3U</button>
+          <button id="btn-zip">Create ZIP Archive</button>
+        </div>
+        <p id="tool-msg" class="muted"></p>
+        <div id="files-list" class="list"></div>
+      </section>
+
+      <section class="card">
+        <h2>4. File Operation History</h2>
+        <div id="history-list" class="list"></div>
+      </section>
+    </main>
+
+    <script src="renderer.js"></script>
+  </body>
+</html>

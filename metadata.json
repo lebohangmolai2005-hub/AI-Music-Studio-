@@ -1,0 +1,6 @@
+{
+  "name": "AI Music Hub",
+  "description": "Conversational AI music discovery, authorised audio downloader, smart playlist folder creator, and integrated studio player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
